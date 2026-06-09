@@ -44,6 +44,14 @@ Key features include:
 5. **Rule-Based Engine:** Built a Python engine to flag resources violating FinOps thresholds (e.g., CPU < 10% = Terminate).
 6. **Dashboard Specifications:** Outlined DAX measures and Power BI visuals for executive reporting.
 
+
+## Dataset
+- 6,500 synthetic billing records
+- 5 Azure services: VMs, SQL, App Services, Storage, Functions
+- 4 regions: East US, West Europe, Southeast Asia, Central India
+- Full year 2024 (Jan–Dec)
+- Realistic cost distribution with injected anomalies
+
 ## 💡 Key Insights & Business Impact
 - **Discovered Waste:** Detected ~20% of cloud spend associated with idle/zombie Virtual Machines.
 - **Downsizing Opportunity:** Found numerous Premium SKUs running at <30% memory utilization.
@@ -59,6 +67,28 @@ Key features include:
 - `06_finops_rules_engine.py` - Python optimization recommendation script.
 - `07_power_bi_specifications.md` - Dashboard layout and DAX guide.
 - `business_insights.md` - Executive summary for stakeholders.
+
+#ScreenShots
+PAGE-1:
+- Total spend KPIs with month-over-month comparison
+- Monthly cost trend with anomaly threshold line
+- Cost breakdown by Azure service and region
+- Top 10 most expensive resources
+<img width="1177" height="738" alt="image" src="https://github.com/user-attachments/assets/8bc388ec-ad5e-4e40-9197-16699997d6d4" />
+
+PAGE-2:
+- CPU vs Cost scatter plot identifying waste zones
+- Underutilized and idle resource analysis
+- Storage utilization by service
+- Conditional formatted resource status table
+<img width="1170" height="731" alt="image" src="https://github.com/user-attachments/assets/2de9681b-feb6-4405-b90e-b45b2fa17544" />
+
+PAGE-3:
+- Rule-based optimization engine
+- Actionable recommendation table per resource
+- Estimated monthly savings quantification
+- Savings breakdown by issue type and service
+<img width="1135" height="713" alt="image" src="https://github.com/user-attachments/assets/e3489ace-dca8-4208-961f-1ae98402f5b8" />
 
 ## 👨‍💻 How to Run This Project
 1. Clone this repository.
