@@ -1,0 +1,46 @@
+<svg width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Drop Shadow Filter -->
+    <filter id="shadow" x="-2%" y="-2%" width="104%" height="104%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-opacity="0.1" />
+    </filter>
+  </defs>
+
+  <!-- Main Background -->
+  <rect x="0" y="0" width="1920" height="1080" fill="#F3F4F6" />
+
+  <!-- 4 Main Content Panels with Shadows -->
+  <rect x="270" y="90" width="800" height="470" rx="8" ry="8" fill="#FFFFFF" filter="url(#shadow)" />
+  <rect x="1090" y="90" width="800" height="470" rx="8" ry="8" fill="#FFFFFF" filter="url(#shadow)" />
+  <rect x="270" y="580" width="800" height="470" rx="8" ry="8" fill="#FFFFFF" filter="url(#shadow)" />
+  <rect x="1090" y="580" width="800" height="470" rx="8" ry="8" fill="#FFFFFF" filter="url(#shadow)" />
+
+  <!-- Top Header Bar -->
+  <rect x="0" y="0" width="1920" height="70" fill="#0B1A30" />
+  <text x="30" y="45" font-family="Segoe UI, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">Azure Cloud Cost Optimization &amp; FinOps Analytics Dashboard</text>
+
+  <!-- Left Sidebar Navigation -->
+  <rect x="0" y="70" width="250" height="1010" fill="#132337" />
+  
+  <!-- Sidebar Menu Items (Visual only, to be used as background) -->
+  <rect x="15" y="90" width="220" height="50" rx="6" ry="6" fill="#0078D4" />
+  <text x="35" y="122" font-family="Segoe UI, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">Overview</text>
+  
+  <text x="35" y="180" font-family="Segoe UI, sans-serif" font-size="16" fill="#A0ABC0">Resource Optimization</text>
+  <text x="35" y="230" font-family="Segoe UI, sans-serif" font-size="16" fill="#A0ABC0">Cost Anomalies</text>
+  <text x="35" y="280" font-family="Segoe UI, sans-serif" font-size="16" fill="#A0ABC0">Savings Recommendations</text>
+  
+  <!-- Section Titles baked into the background so you don't need Text boxes in Power BI -->
+  <text x="300" y="130" font-family="Segoe UI, sans-serif" font-size="18" font-weight="bold" fill="#0078D4">1. EXECUTIVE OVERVIEW</text>
+  <text x="300" y="155" font-family="Segoe UI, sans-serif" font-size="14" fill="#605E5C">High level summary of Azure cloud spending</text>
+
+  <text x="1120" y="130" font-family="Segoe UI, sans-serif" font-size="18" font-weight="bold" fill="#0078D4">2. RESOURCE OPTIMIZATION</text>
+  <text x="1120" y="155" font-family="Segoe UI, sans-serif" font-size="14" fill="#605E5C">Identify underutilized and over-provisioned resources</text>
+
+  <text x="300" y="620" font-family="Segoe UI, sans-serif" font-size="18" font-weight="bold" fill="#0078D4">3. COST ANOMALY DETECTION</text>
+  <text x="300" y="645" font-family="Segoe UI, sans-serif" font-size="14" fill="#605E5C">Detect unusual spikes and investigate root causes</text>
+
+  <text x="1120" y="620" font-family="Segoe UI, sans-serif" font-size="18" font-weight="bold" fill="#0078D4">4. FINOPS SAVINGS RECOMMENDATIONS</text>
+  <text x="1120" y="645" font-family="Segoe UI, sans-serif" font-size="14" fill="#605E5C">Actionable recommendations to optimize cloud spend</text>
+
+</svg>

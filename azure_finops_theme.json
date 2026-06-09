@@ -1,0 +1,58 @@
+{
+  "name": "Azure FinOps Theme",
+  "dataColors": [
+    "#0078D4", 
+    "#107C41", 
+    "#D13438", 
+    "#FFB900", 
+    "#00188F", 
+    "#00B294", 
+    "#EA4300", 
+    "#A80000"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#252423",
+  "tableAccent": "#0078D4",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "outspacePane": [{
+          "backgroundColor": {"solid": {"color": "#F3F4F6"}},
+          "foregroundColor": {"solid": {"color": "#252423"}},
+          "transparency": 0
+        }],
+        "background": [{
+          "show": false
+        }],
+        "visualHeader": [{
+          "show": false
+        }],
+        "border": [{
+          "show": false
+        }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{
+          "transparency": 100
+        }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{
+          "color": {"solid": {"color": "#252423"}},
+          "fontSize": 24,
+          "fontFamily": "Segoe UI"
+        }],
+        "categoryLabels": [{
+          "show": true,
+          "color": {"solid": {"color": "#605E5C"}},
+          "fontSize": 12,
+          "fontFamily": "Segoe UI"
+        }]
+      }
+    }
+  }
+}

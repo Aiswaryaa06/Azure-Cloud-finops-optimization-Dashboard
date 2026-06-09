@@ -1,0 +1,152 @@
+Resource,Service,Issue,Recommendation,Estimated Monthly Savings
+res-sql-7666cf,SQL Databases,Idle Resource (CPU < 10%),"Deallocate, Terminate, or apply Auto-shutdown scheduling.",981.22
+res-vir-8cdd29,Virtual Machines,Idle Resource (CPU < 10%),"Deallocate, Terminate, or apply Auto-shutdown scheduling.",478.73
+res-app-099f4a,App Services,Idle Resource (CPU < 10%),"Deallocate, Terminate, or apply Auto-shutdown scheduling.",446.07
+res-app-067109,App Services,Idle Resource (CPU < 10%),"Deallocate, Terminate, or apply Auto-shutdown scheduling.",402.98
+res-app-cf4093,App Services,Idle Resource (CPU < 10%),"Deallocate, Terminate, or apply Auto-shutdown scheduling.",330.46
+res-sql-751e35,SQL Databases,Underutilized (CPU: 17.4%),Downsize SKU from Premium to a lower tier.,283.49
+res-vir-a8de8b,Virtual Machines,Underutilized (CPU: 17.1%),Downsize SKU from Premium to a lower tier.,232.21
+res-vir-bf0595,Virtual Machines,Underutilized (CPU: 17.2%),Downsize SKU from Premium to a lower tier.,226.22
+res-vir-5cfd65,Virtual Machines,Underutilized (CPU: 17.6%),Downsize SKU from Premium to a lower tier.,195.41
+res-sql-bd78cb,SQL Databases,Underutilized (CPU: 17.3%),Downsize SKU from Standard to a lower tier.,172.02
+res-sql-3aa272,SQL Databases,Underutilized (CPU: 15.9%),Downsize SKU from Standard to a lower tier.,164.26
+res-sql-465fe7,SQL Databases,Underutilized (CPU: 17.8%),Downsize SKU from Standard to a lower tier.,163.86
+res-app-14db3e,App Services,Idle Resource (CPU < 10%),"Deallocate, Terminate, or apply Auto-shutdown scheduling.",137.62
+res-sql-095fb4,SQL Databases,Underutilized (CPU: 17.8%),Downsize SKU from Standard to a lower tier.,132.42
+res-sql-7f7816,SQL Databases,Underutilized (CPU: 17.8%),Downsize SKU from Standard to a lower tier.,120.81
+res-sql-4e9a9e,SQL Databases,Underutilized (CPU: 18.1%),Downsize SKU from Standard to a lower tier.,112.03
+res-vir-4c58a0,Virtual Machines,Underutilized (CPU: 17.8%),Downsize SKU from Standard to a lower tier.,81.78
+res-app-a0c766,App Services,Underutilized (CPU: 18.1%),Downsize SKU from Standard to a lower tier.,75.11
+res-vir-b092f1,Virtual Machines,Underutilized (CPU: 17.4%),Downsize SKU from Standard to a lower tier.,73.38
+res-app-5c4d8e,App Services,Idle Resource (CPU < 10%),"Deallocate, Terminate, or apply Auto-shutdown scheduling.",72.27
+res-vir-5ebdc2,Virtual Machines,Idle Resource (CPU < 10%),"Deallocate, Terminate, or apply Auto-shutdown scheduling.",70.66
+res-vir-111476,Virtual Machines,Idle Resource (CPU < 10%),"Deallocate, Terminate, or apply Auto-shutdown scheduling.",64.64
+res-app-e17ea2,App Services,Idle Resource (CPU < 10%),"Deallocate, Terminate, or apply Auto-shutdown scheduling.",61.99
+res-app-793463,App Services,Idle Resource (CPU < 10%),"Deallocate, Terminate, or apply Auto-shutdown scheduling.",60.49
+res-sql-ef3d97,SQL Databases,Underutilized (CPU: 17.3%),Downsize SKU from Basic to a lower tier.,56.56
+res-vir-202d3e,Virtual Machines,Underutilized (CPU: 17.1%),Downsize SKU from Standard to a lower tier.,50.93
+res-vir-f5c63d,Virtual Machines,Idle Resource (CPU < 10%),"Deallocate, Terminate, or apply Auto-shutdown scheduling.",46.44
+res-vir-342d1c,Virtual Machines,Underutilized (CPU: 17.3%),Downsize SKU from Standard to a lower tier.,39.83
+res-app-7cf726,App Services,Underutilized (CPU: 17.5%),Downsize SKU from Basic to a lower tier.,32.78
+res-vir-216ea9,Virtual Machines,Underutilized (CPU: 16.6%),Downsize SKU from Basic to a lower tier.,25.5
+res-app-0672e6,App Services,Underutilized (CPU: 16.6%),Downsize SKU from Basic to a lower tier.,23.06
+res-vir-fd67b2,Virtual Machines,Underutilized (CPU: 17.2%),Downsize SKU from Basic to a lower tier.,21.1
+res-sto-be1a24,Storage Accounts,Storage Waste (Util: 12.3%),Move data to cool/archive tier or reduce provisioned capacity.,8.17
+res-sto-f29eea,Storage Accounts,Storage Waste (Util: 12.7%),Move data to cool/archive tier or reduce provisioned capacity.,7.88
+res-sto-75f2f1,Storage Accounts,Storage Waste (Util: 13.1%),Move data to cool/archive tier or reduce provisioned capacity.,7.39
+res-sto-c4afbb,Storage Accounts,Storage Waste (Util: 13.7%),Move data to cool/archive tier or reduce provisioned capacity.,5.32
+res-sto-0f4ac8,Storage Accounts,Storage Waste (Util: 12.8%),Move data to cool/archive tier or reduce provisioned capacity.,2.83
+res-sto-9be46f,Storage Accounts,Storage Waste (Util: 13.5%),Move data to cool/archive tier or reduce provisioned capacity.,2.79
+res-sto-52c95c,Storage Accounts,Storage Waste (Util: 12.2%),Move data to cool/archive tier or reduce provisioned capacity.,2.11
+res-sto-38550d,Storage Accounts,Storage Waste (Util: 13.0%),Move data to cool/archive tier or reduce provisioned capacity.,1.99
+res-sto-314acb,Storage Accounts,Storage Waste (Util: 11.9%),Move data to cool/archive tier or reduce provisioned capacity.,1.68
+res-app-87ce8b,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-990493,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-6d5a4b,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-66bab5,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-69e10f,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-7cf726,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-343657,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-3def87,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-2b959f,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-495b27,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-0672e6,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-0088ee,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-190051,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-6a0066,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-997d8c,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-ffd933,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-031868,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-f5f6a8,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-d813e5,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-ecbf03,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-d68a7f,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-c3ffca,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-465fe7,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-3aa272,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-fd46b6,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-cc4e24,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-d097bf,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-ebb54f,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-f58b56,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-a0c766,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-532bcc,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-5eaa67,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-6beefa,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-697970,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-9991f8,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-b33402,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-c2729d,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-98a1f5,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-01b77f,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-1bd2b4,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-1edb7b,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-2a43b8,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-35db9d,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-405079,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-azu-4b8881,Azure Functions,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-app-fa84e3,App Services,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-ef3d97,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-db4a14,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-d884e5,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-d32d9f,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-d0c1e6,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-d21bef,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-cbc18e,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-bd78cb,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-85b223,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-aea6eb,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-a220f9,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-954ec7,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-8442fe,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-8822c2,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-7a8022,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-7f7816,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-095fb4,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-1def6e,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-694623,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-751e35,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-4e9a9e,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-0be89a,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-64ba25,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-44a4ca,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-75f2f1,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-6c27fe,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-1165ec,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-1de08c,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-2f8c9c,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-f05841,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-fa7ddc,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sql-fc6a2e,SQL Databases,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-129d45,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-f29eea,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-e705f1,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-f09935,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-d7e23e,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-b65c8f,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-be1a24,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-bfca2b,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-816ac0,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-8c203b,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-b39172,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-sto-0f4ac8,Storage Accounts,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-4c58a0,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-48eb4a,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-1754b8,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-216ea9,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-76d84a,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-744200,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-67a37b,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-5cfd65,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-5b8da9,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-a3215e,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-906f94,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-919ed8,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-b092f1,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-a8de8b,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-9940fa,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-bf0595,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-d250f5,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-cf9bd1,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-e76d64,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
+res-vir-dfd2c3,Virtual Machines,Cost Anomaly Detected,Investigate recent deployments or set up Azure Cost Alerts.,Preventative
